@@ -1,0 +1,4 @@
+<h1>Все товары</h1>
+{% for p in products %}
+    <p>{{ p.name }} ({{ p.category.name }}) — {{ p.price }} руб.</p>
+{% endfor %}

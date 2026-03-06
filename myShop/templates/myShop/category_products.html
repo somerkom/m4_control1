@@ -1,0 +1,7 @@
+<h1>Товары категории: {{ category.name }}</h1>
+{% for p in products %}
+    <p>{{ p.name }} — {{ p.price }} руб.</p>
+{% empty %}
+    <p>Пусто</p>
+{% endfor %}
+<a href="{% url 'category_list' %}">Назад</a>
